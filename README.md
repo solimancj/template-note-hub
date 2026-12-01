@@ -47,3 +47,6 @@ Template-Note-Hub/
     ├── theme.py         # Catppuccin Mocha palette, fonts & ttk styling
     ├── ui_main.py       # Main window, shortcuts & Win32 clipboard helpers
     └── widgets.py       # Custom Canvas pill tabs, rounded cards, scrollbar & tooltips
+
+## 🙏 Acknowledgments
+* Built and documented with assistance from **Google Gemini Hydrogen and Neon**.
