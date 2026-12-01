@@ -1,0 +1,1 @@
+"""Template & Note Hub modular package."""
