@@ -2,6 +2,8 @@
 
 A lightweight, fast, zero-dependency desktop application built with Python and Tkinter for managing reusable **email templates**, **AI prompts**, **snippets**, and **quick notes**. Styled in a custom **Catppuccin Mocha** dark theme with rounded cards, pill tabs, and native Windows optimizations.
 
+<img width="1077" height="729" alt="image" src="https://github.com/user-attachments/assets/92bac50b-3b3c-4d36-bb58-8ee0a0563ec2" />
+
 ---
 
 ## ✨ Features
@@ -45,4 +47,3 @@ Template-Note-Hub/
     ├── theme.py         # Catppuccin Mocha palette, fonts & ttk styling
     ├── ui_main.py       # Main window, shortcuts & Win32 clipboard helpers
     └── widgets.py       # Custom Canvas pill tabs, rounded cards, scrollbar & tooltips
-<img width="1077" height="729" alt="image" src="https://github.com/user-attachments/assets/92bac50b-3b3c-4d36-bb58-8ee0a0563ec2" />
